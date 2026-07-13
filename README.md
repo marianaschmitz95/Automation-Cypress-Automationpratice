@@ -1,6 +1,6 @@
 # 🧪 AutomationPractice — Portfólio de Quality Assurance
 
-Bem-vindo ao meu repositório de testes automatizados! Aqui documento minha prática em **Quality Assurance com Automação**, cobrindo cenários de cadastro de usuário da aplicação [AutomationPractice](https://www.automationpratice.com.br/) com testes end-to-end utilizando Cypress.
+Bem-vindo ao meu repositório de testes automatizados! Aqui documento minha prática em **Quality Assurance com Automação**, cobrindo cenários de cadastro de usuário da aplicação [AutomationPratice](https://www.automationpratice.com.br/) com testes end-to-end utilizando Cypress.
 
 ---
 
